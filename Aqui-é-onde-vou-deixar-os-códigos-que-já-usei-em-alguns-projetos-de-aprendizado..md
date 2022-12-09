@@ -7,6 +7,8 @@ float resultado = Float.parseFloat(tfPrimeiroNumero.getText()) + Float.parseFloa
     lResultado.setText(String.valueOf(resultado));
 com esse código ele soma os valores numéricos das duas caixas de texto e passa o resultado para a caixa de texto resultado.
 
+end;
+
 Código para chamar outro formulário em Delphi:
 
 primeiramente declaramos a variável para o formulário que queremos chamar.
@@ -22,7 +24,7 @@ frm:= TForm5.Create(nil);
       frm.DisposeOf;
       end); 
 
-o ShowModal faz com que o usuárioo não consiga interagir com o formulário que está atrás.
+o ShowModal faz com que o usuário não consiga interagir com o formulário que está atrás.
 
 
 Código para chamar o WhatsApp no seu aplicativo:
